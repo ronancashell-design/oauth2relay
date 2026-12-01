@@ -5,5 +5,5 @@ responses>=0.26.3
 flask>=2.3.0
 werkzeug>=3.1.9
 psutil>=7.2.2
-pyjwt>=2.8.0
+pyjwt>=2.15.1
 cryptography>=41.0.0
