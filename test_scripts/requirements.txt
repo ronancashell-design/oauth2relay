@@ -1,6 +1,6 @@
 requests>=2.34.2
 pytest>=9.2.0
-pytest-mock>=3.11.0
+pytest-mock>=3.17.0
 responses>=0.26.3
 flask>=2.3.0
 werkzeug>=3.1.9
